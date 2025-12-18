@@ -1,0 +1,72 @@
+:root{
+    --blue-color: #003471;
+    --white-color: #ffffff;
+    --red-color: #df1d1d;
+    --dark-color: #212529;
+    --card-bg: #1f1f1f;
+}
+body{
+    background-color:  var(--white-color);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* navbar */
+.navbar {
+    background-color: var(--blue-color);
+    color: var(--white-color);
+}
+#toggleBtn{
+    border: none;
+}
+.dark-mode{
+    background-color: var(--dark-color);
+}
+/* Dark-Mode */
+.dark-mode .navbar-toggler{
+    background-color: var(--white-color);
+    color: #ffffff;
+}
+.dark-mode .navbar {
+    background-color: var(--dark-color)!important;
+}
+
+.dark-mode .nav-link , .dark-mode .navbar-brand {
+    color: var(--white-color) !important;
+}
+
+.dark-mode .card{
+    background-color: var(--card-bg);
+    color: var(--white-color);
+}
+.dark-mode #BLOG h2{
+    color: var(--white-color);
+}
+.dark-mode .container h2{
+    color: var(--white-color);
+}
+.dark-mode input ,.dark-mode textarea{
+    background-color: var(--card-bg);
+}
+ .dark-mode .accordion-button ,.dark-mode .accordion-body{
+    background-color: var(--card-bg);
+    color: var(--white-color);
+ }
+ .dark-mode input::placeholder , .dark-mode textarea::placeholder{
+    color: var(--white-color);
+ }
+/* hero */
+.carousel-item{
+    height: 80vh;
+    object-fit: cover;
+}
+#hero h1{
+    color: var(--blue-color);
+}
+/* Buttons */
+.btn{
+    background-color: var(--blue-color);
+    color: var(--white-color);
+}
+.btn-hero{
+    background-color: var(--red-color);
+}
